@@ -3,7 +3,7 @@
 
 ---
 
-### 🔧 About me
+### About me
 
 I like building things that do more than just run on a screen. Currently studying Computer Engineering at Concordia (2028), with a growing interest in embedded systems, chip design, and making hardware do what it's supposed to.
 
@@ -15,7 +15,7 @@ I like building things that do more than just run on a screen. Currently studyin
 
 ---
 
-### 🧰 Tech I work with
+### Tech I work with
 
 **Languages:** C · C++ · Arm Assembly · VHDL · Python · Java · Kotlin · SQL
 **Embedded:** STM32 · ESP32 · FPGAs · BLE · IMU/EMG sensors · servo control 
@@ -23,7 +23,7 @@ I like building things that do more than just run on a screen. Currently studyin
 
 ---
 
-### ⚡ Away from the keyboard
+### Away from the keyboard
 
 - I run **track & field** for Concordia. Debugging and intervals both build patience.
 - Always deep into **mangas**, and always taking recommendations.
@@ -31,7 +31,7 @@ I like building things that do more than just run on a screen. Currently studyin
 
 ---
 
-### 📫 Let's connect
+### Let's connect
 
 📧 e_gomaga@live.concordia.ca
 
