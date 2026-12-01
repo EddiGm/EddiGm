@@ -34,5 +34,5 @@ I like building things that do more than just run on a screen. Currently studyin
 ### Let's connect
 
 📧 e_gomaga@live.concordia.ca
+👤 https://www.linkedin.com/in/edmond-raoul-goma-gakissa-a96569230/
 
-<p align="center"><i>Always open to embedded / firmware internship opportunities. Feel free to reach out!</i></p>
