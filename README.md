@@ -3,7 +3,6 @@
 <p align="center">
   <img src="./assets/Night.gif" width="50%" />
 </p>
----
 
 ### About me
 
