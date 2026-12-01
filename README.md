@@ -1,7 +1,7 @@
-<p align="center"><i>Computer Engineering student at Concordia University · Montréal, QC</i></p>
 <p align="center">
   <img src="./assets/Night.gif" width="50%" />
 </p>
+<p align="center"><i>Computer Engineering student at Concordia University · Montréal, QC</i></p>
 
 ### About me
 
