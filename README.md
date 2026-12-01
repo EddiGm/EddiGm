@@ -26,5 +26,6 @@ I like building things that do more than just run on a screen. Currently studyin
 ### Let's connect
 
 📧 [Email](mailto:e_gomaga@live.concordia.ca)<br>
-👤 [LinkedIn](https://www.linkedin.com/in/edmond-raoul-goma-gakissa-a96569230/)
+👤 [LinkedIn](https://www.linkedin.com/in/edmond-raoul-goma-gakissa-a96569230/)<br>
+👾 [Discord](https://discord.com/users/1045278813241757767)
 
