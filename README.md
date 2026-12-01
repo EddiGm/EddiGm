@@ -8,7 +8,7 @@
 I like working where software meets hardware: firmware that reads real sensors, drives real actuators, and either works on the bench or doesn't. I'm studying Computer Engineering at Concordia (expected 2028) and I'm aiming for **embedded systems and firmware** work.
 
 - **Currently building:** ReBand, a wearable rehab monitor. An ESP32 streams IMU and EMG data over BLE to an Android app.
-- **Work:** Electrical Engineering Intern at SYSTRA Canada (power, data acquisition and control systems)
+- **Work:** Previous Electrical Engineering Intern @ SYSTRA Canada (power, data analysis and control systems)
 - **Learning:** RTOS concepts, low-level drivers, and digital design on FPGAs
 - **Community:** Former VP of the NSBE Concordia Chapter
 - **Languages:** French · English · a bit of Spanish
