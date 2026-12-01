@@ -1,4 +1,4 @@
-<p align="center"><i>Edmond-Raoul Goma-Gakissa</i></p>
+<p align="center">Edmond-Raoul Goma-Gakissa</p>
 <p align="center">
   <img src="./assets/Night.gif" width="75%" />
 </p>
