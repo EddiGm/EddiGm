@@ -1,7 +1,7 @@
 <h1 align="center"> Edmond Goma </h1>
 <p align="center"><i>Computer Engineering student at Concordia University · Montréal, QC</i></p>
 <p align="center">
-  <img src="./assets/animation.gif" width="100%" />
+  <img src="./assets/Night.gif" width="100%" />
 </p>
 ---
 
