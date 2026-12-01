@@ -17,8 +17,8 @@ I like building things that do more than just run on a screen. Currently studyin
 
 ### Tech I work with
 
-**Languages:** C · C++ · Arm Assembly · VHDL · Python · Java · Kotlin · SQL
-**Embedded:** STM32 · ESP32 · FPGAs · BLE · IMU/EMG sensors · servo control 
+**Languages:** C · C++ · Arm Assembly · VHDL · Python · Java · Kotlin · SQL <br>
+**Embedded:** STM32 · ESP32 · FPGAs · BLE · IMU/EMG sensors · servo control <br>
 **Tools:** Git · Linux · ModelSim · Vivado · Android Studio
 
 ---
@@ -33,6 +33,6 @@ I like building things that do more than just run on a screen. Currently studyin
 
 ### Let's connect
 
-📧 e_gomaga@live.concordia.ca
+📧 e_gomaga@live.concordia.ca <br>
 👤 https://www.linkedin.com/in/edmond-raoul-goma-gakissa-a96569230/
 
