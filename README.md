@@ -5,7 +5,7 @@
 
 ### 🔧 About me
 
-I like working where software meets hardware: firmware that reads real sensors, drives real actuators, and either works on the bench or doesn't. I'm studying Computer Engineering at Concordia (expected 2028) and I'm aiming for **embedded systems and firmware** work.
+I like building things that do more than just run on a screen. Currently studying Computer Engineering at Concordia (2028), with a growing interest in embedded systems, chip design, and making hardware do what it's supposed to.
 
 - **Currently building:** ReBand, a wearable rehab monitor. An ESP32 streams IMU and EMG data over BLE to an Android app.
 - **Work:** Previous Electrical Engineering Intern @ SYSTRA Canada (power, data analysis and control systems)
@@ -18,7 +18,7 @@ I like working where software meets hardware: firmware that reads real sensors, 
 ### 🧰 Tech I work with
 
 **Languages:** C · C++ · Arm Assembly · VHDL · Python · Java · Kotlin · SQL
-**Embedded:** STM32 · ESP32 · BLE · IMU/EMG sensors · servo control · FPGA
+**Embedded:** STM32 · ESP32 · FPGAs · BLE · IMU/EMG sensors · servo control 
 **Tools:** Git · Linux · ModelSim · Vivado · Android Studio
 
 ---
