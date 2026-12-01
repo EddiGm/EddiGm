@@ -1,4 +1,4 @@
-<h1 align="center">Hey, I'm Eddy! </h1>
+<h1 align="center">Hey, I'm Eddy </h1>
 <p align="center"><i>Computer Engineering student at Concordia University · Montréal, QC</i></p>
 
 ---
@@ -23,16 +23,8 @@ I like building things that do more than just run on a screen. Currently studyin
 
 ---
 
-### Away from the keyboard
-
-- I run **track & field** for Concordia. Debugging and intervals both build patience.
-- Always deep into **mangas**, and always taking recommendations.
-- I love **cooking**. A recipe is just an algorithm you get to eat.
-
----
-
 ### Let's connect
 
-📧 e_gomaga@live.concordia.ca <br>
-👤 https://www.linkedin.com/in/edmond-raoul-goma-gakissa-a96569230/
+📧 [Email](mailto:e_gomaga@live.concordia.ca)<br>
+👤 [LinkedIn](https://www.linkedin.com/in/edmond-raoul-goma-gakissa-a96569230/)
 
