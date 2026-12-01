@@ -5,13 +5,13 @@
 
 ### About me
 
-I like building things that do more than just run on a screen. Currently studying Computer Engineering at Concordia (2028), with a growing interest in embedded systems, chip design, and making hardware do what it's supposed to.
+I like building things that do more than just run on a screen.
 
 - **Currently building:** ReBand, a wearable rehab monitor. An ESP32 streams IMU and EMG data over BLE to an Android app.
-- **Work:** Previous Electrical Engineering Intern @ SYSTRA Canada (power, data analysis and control systems)
+- **Work:** Previous EE Intern @ SYSTRA Canada (power, data analysis and control systems)
 - **Learning:** RTOS concepts, low-level drivers, and digital design on FPGAs
 - **Community:** Former VP of the NSBE Concordia Chapter
-- **Languages:** French · English · a bit of Spanish
+- **Languages:** French · English · Spanish (Learning)
 
 ---
 
