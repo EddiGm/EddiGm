@@ -1,5 +1,5 @@
 <p align="center">
-  <b><a href="https://eddigm.github.io/PersonalWebsite/">Edmond-Raoul Goma-Gakissa</a></b><br>
+  <b><a href="https://eddigm.github.io/PersonalWebsite/">Edmond-Raoul Goma-Gakissa</a></b><br></p>
   <img src="./assets/Night.gif" width="75%" />
 </p>
 
