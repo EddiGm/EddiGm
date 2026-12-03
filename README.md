@@ -26,6 +26,7 @@ I like building things that do more than just run on a screen.
 
 ### Let's connect
 
+👨🏾‍💻 [Website](https://eddigm.github.io/PersonalWebsite/)<br>
 📧 [Email](mailto:e_gomaga@live.concordia.ca)<br>
 👤 [LinkedIn](https://www.linkedin.com/in/edmond-raoul-goma-gakissa-a96569230/)<br>
 👾 [Discord](https://discord.com/users/1045278813241757767)
