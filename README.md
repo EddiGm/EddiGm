@@ -1,7 +1,7 @@
 <p align="center">
   <b><a href="https://eddigm.github.io/PersonalWebsite/">Edmond-Raoul Goma-Gakissa</a></b><br></p>
   <p align="center">
-  <img src="./assets/Night.gif" width="80%" />
+  <img src="./assets/Night.gif" width="60%" />
 </p>
 
 ### About me
