@@ -6,7 +6,7 @@
 
 ### About me
 
-I like building things that do more than just run on a screen.
+I like building things that do more than just run on a screen
 
 - **Currently building:** ReBand, a wearable rehab monitor. An ESP32 streams IMU and EMG data over BLE to an Android app.
 - **Work:** Previous EE Intern @ SYSTRA Canada (power, data analysis and control systems)
